@@ -202,7 +202,7 @@ https://physics.nyu.edu/pine/pymanual/html/chap9/chap9_scipy.html#numerical-inte
 #### méthodes simples à la maison (trapèze et diff)
 #### d'autres méthodes
 #### Préparation sur la physique du problème (à la maison)
-#### Mini-projet sur les franges d'interférences ??? (3h)
+#### Mini-projet sur les franges d'interférences ??? (3h) -> est-ce qu'ils l'auront vu? (au 1er semestre pas sûr)
 Alternative: électrostatique ???
 
 ------------------------------------
