@@ -1,2 +1,2 @@
-- [phys-mod – Syllabus]
+- [[phys-mod – Syllabus]]
 
